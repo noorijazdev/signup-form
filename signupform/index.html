@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Professional Signup Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <form class="signup-form" onsubmit="event.preventDefault(); alert('Form submitted!');">
+        <h2>Create Account</h2>
+
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required />
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required />
+        </div>
+
+        <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password"
+                required />
+        </div>
+
+        <button type="submit">Sign Up</button>
+
+        <div class="form-footer">
+            Already have an account? <a href="#">Log in</a>
+        </div>
+    </form>
+
+</body>
+
+</html>
